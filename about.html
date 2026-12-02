@@ -1,0 +1,49 @@
+<DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про нас — Кафе "Ночка"</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand-name">Кафе "Ночка"</div>
+        <nav class="site-nav">
+            <a href="index.html" data-i18n="nav_home">Головна</a>
+            <a href="about.html" class="active" data-i18n="nav_about">Про нас</a>
+            <a href="services.html" data-i18n="nav_services">Меню</a>
+            <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+            <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+        </nav>
+        <div class="lang-switch">
+            <button data-lang="uk" class="active">UA</button>
+            <button data-lang="ru">RU</button>
+            <button data-lang="en">EN</button>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main class="page-main">
+        <h1 data-i18n="about_heading">Про заклад</h1>
+        <div class="content-grid">
+            <div class="text-block">
+                <p data-i18n="about_p1">Кафе "Ночка" приймає відвідувачів цілодобово без вихідних. Заклад орієнтований на надання послуг громадського харчування в будь-який час доби.</p>
+                <p data-i18n="about_p2">Телефон для довідок та замовлень: +380 67 540 8909.</p>
+            </div>
+            <figure class="content-figure">
+                <img src="images/photo-02.jpg" alt="Інтер'єр кафе Ночка" loading="lazy">
+            </figure>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p data-i18n="footer_address">проспект Миру, 93, Конотоп</p>
+        <p>© Кафе "Ночка"</p>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
