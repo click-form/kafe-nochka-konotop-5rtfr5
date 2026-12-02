@@ -1,0 +1,51 @@
+<DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Кафе "Ночка"</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand-name">Кафе "Ночка"</div>
+        <nav class="site-nav">
+            <a href="index.html" data-i18n="nav_home">Головна</a>
+            <a href="about.html" data-i18n="nav_about">Про нас</a>
+            <a href="services.html" data-i18n="nav_services">Меню</a>
+            <a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a>
+            <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+        </nav>
+        <div class="lang-switch">
+            <button data-lang="uk" class="active">UA</button>
+            <button data-lang="ru">RU</button>
+            <button data-lang="en">EN</button>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main class="page-main">
+        <h1 data-i18n="gallery_heading">Фотогалерея</h1>
+        <div class="gallery-grid">
+            <figure>
+                <img src="images/photo-03.jpg" alt="Кафе Ночка фото 1" loading="lazy">
+            </figure>
+            <figure>
+                <img src="images/photo-04.jpg" alt="Кафе Ночка фото 2" loading="lazy">
+            </figure>
+            <figure>
+                <img src="images/photo-05.jpg" alt="Кафе Ночка фото 3" loading="lazy">
+            </figure>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p data-i18n="footer_address">проспект Миру, 93, Конотоп</p>
+        <p>© Кафе "Ночка"</p>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
