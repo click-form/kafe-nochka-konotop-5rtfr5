@@ -1,0 +1,56 @@
+<DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — Кафе "Ночка"</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand-name">Кафе "Ночка"</div>
+        <nav class="site-nav">
+            <a href="index.html" data-i18n="nav_home">Головна</a>
+            <a href="about.html" data-i18n="nav_about">Про нас</a>
+            <a href="services.html" class="active" data-i18n="nav_services">Меню</a>
+            <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+            <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+        </nav>
+        <div class="lang-switch">
+            <button data-lang="uk" class="active">UA</button>
+            <button data-lang="ru">RU</button>
+            <button data-lang="en">EN</button>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main class="page-main">
+        <h1 data-i18n="services_heading">Послуги та асортимент</h1>
+        <p class="section-lead" data-i18n="services_lead">Цілодобове обслуговування відвідувачів:</p>
+        
+        <div class="menu-list">
+            <div class="menu-item">
+                <h3 data-i18n="menu_item_1_title">Гарячі напої та чай</h3>
+                <p data-i18n="menu_item_1_desc">Доступно цілодобово</p>
+            </div>
+            <div class="menu-item">
+                <h3 data-i18n="menu_item_2_title">Основні страви</h3>
+                <p data-i18n="menu_item_2_desc">Приготування у денний та нічний час</p>
+            </div>
+            <div class="menu-item">
+                <h3 data-i18n="menu_item_3_title">Закуски та десерти</h3>
+                <p data-i18n="menu_item_3_desc">Великий вибір позицій</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p data-i18n="footer_address">проспект Миру, 93, Конотоп</p>
+        <p>© Кафе "Ночка"</p>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
