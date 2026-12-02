@@ -1,0 +1,57 @@
+<DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Кафе "Ночка"</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand-name">Кафе "Ночка"</div>
+        <nav class="site-nav">
+            <a href="index.html" data-i18n="nav_home">Головна</a>
+            <a href="about.html" data-i18n="nav_about">Про нас</a>
+            <a href="services.html" data-i18n="nav_services">Меню</a>
+            <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+            <a href="contacts.html" class="active" data-i18n="nav_contacts">Контакти</a>
+        </nav>
+        <div class="lang-switch">
+            <button data-lang="uk" class="active">UA</button>
+            <button data-lang="ru">RU</button>
+            <button data-lang="en">EN</button>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main class="page-main">
+        <h1 data-i18n="contacts_heading">Контакти</h1>
+        <div class="contacts-details">
+            <div class="contact-row">
+                <strong data-i18n="label_address">Адреса:</strong>
+                <span>проспект Миру, 93, Конотоп, Сумська область, Україна, 41615</span>
+            </div>
+            <div class="contact-row">
+                <strong data-i18n="label_phone">Телефон:</strong>
+                <a href="tel:+380675408909">+380 67 540 8909</a>
+            </div>
+            <div class="contact-row">
+                <strong data-i18n="label_hours">Години роботи:</strong>
+                <span data-i18n="hours_val">Цілодобово, без вихідних</span>
+            </div>
+            <div class="map-link-wrap">
+                <a href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%B0%D1%84%D0%B5%20%22%D0%9D%D0%BE%D1%87%D0%BA%D0%B0%22&query_place_id=ChIJoww5-hdJKkERBK6PqYBJS7s" target="_blank" rel="noopener" class="btn-primary" data-i18n="map_link">Відкрити у Google Maps</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p data-i18n="footer_address">проспект Миру, 93, Конотоп</p>
+        <p>© Кафе "Ночка"</p>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
